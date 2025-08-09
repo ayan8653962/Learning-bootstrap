@@ -1,0 +1,105 @@
+*{
+  padding: 0px; 
+   margin: 0px;
+   box-sizing: border-box; 
+}
+body{
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  font-style: italic;
+  background-image: url(./img/ayan.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;  
+}
+.abcd{
+   background: #ffffff12 !important;
+  backdrop-filter: blur(25px);
+}
+#ullist:hover {
+  color: blue;
+  text-decoration: underline 3px blue; 
+
+} 
+.ayan{
+   background: #ffffff12 !important;
+  backdrop-filter: blur(25px);
+  margin: 40px 20px 0px 20px;
+  font-weight: 600;
+  border-radius: 6px;
+
+}
+#imgcontainer {
+  background: #ffffff12 !important;
+  backdrop-filter: blur(25px);
+
+}
+
+.kaleem{
+   display: flex;
+   padding: 25px; 
+   flex-wrap: wrap;
+   font-weight: 800;
+   margin: 60px 40px 60px 40px;
+   justify-content: space-between;
+   align-items: center;
+
+}
+.zeeimg img{
+ margin: 12px;
+ border-radius: 5px;
+
+}
+.zeeimg img:hover {
+   box-shadow: 15px 15px 20px black, -15px -15px 20px black;
+   transform: scale(0.6);
+
+}
+.zee{
+
+  text-decoration: underline;
+  
+}
+.zeeshaaa{
+  background: #ffffff12 !important;
+  margin-left: 10px;
+  backdrop-filter: blur(30px);
+  font-weight: 600;
+
+}
+.logo img {
+  width: 200px;
+  height: 50px;
+
+}
+.paragraf{
+ color: white;
+}
+.resumee{
+  text-align: center;
+  margin: 20px;
+  background: #ffffff12 !important;
+  backdrop-filter: blur(20px);
+  border-radius: 5px;
+
+}
+#h44{
+
+  text-decoration: underline 3px blue;
+
+}
+.ayaa{
+   width: 100%;
+   height: auto;
+   margin: 20px 0px;
+   background-repeat: no-repeat;
+   background-image: url(./img/building.web);
+   background-size: cover;
+   flex-shrink: 1;
+
+
+}
+
+
+
