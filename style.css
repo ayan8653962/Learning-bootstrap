@@ -13,13 +13,13 @@ body{
   background-repeat: no-repeat;
   background-attachment: fixed;  
 }
-.abcd{
-   background: #ffffff12 !important;
+.abcd{ 
+  box-shadow: 0px 17px 25px black;
   backdrop-filter: blur(25px);
 }
 #ullist:hover {
   color: blue;
-  text-decoration: underline 3px blue; 
+  text-decoration: underline 2px white; 
 
 } 
 .ayan{
@@ -45,11 +45,12 @@ body{
    justify-content: space-between;
    align-items: center;
 
+
 }
 .zeeimg img{
  margin: 12px;
  border-radius: 5px;
-
+ box-shadow: 10px 10px 20px aqua, -10px -10px 20px aqua;
 }
 .zeeimg img:hover {
    box-shadow: 15px 15px 20px black, -15px -15px 20px black;
@@ -57,16 +58,17 @@ body{
 
 }
 .zee{
-
+  margin-left: 20px;
   text-decoration: underline;
-  
+  color: black !important;
 }
 .zeeshaaa{
   background: #ffffff12 !important;
   margin-left: 10px;
   backdrop-filter: blur(30px);
   font-weight: 600;
-
+  box-shadow: 0px 10px 10px black;
+  
 }
 .logo img {
   width: 200px;
@@ -82,7 +84,7 @@ body{
   background: #ffffff12 !important;
   backdrop-filter: blur(20px);
   border-radius: 5px;
-
+  box-shadow: 0px 10px 10px black;
 }
 #h44{
 
@@ -100,6 +102,40 @@ body{
 
 
 }
+.zzz{
+
+  box-shadow: 0px 10px 10px black;
 
 
+}
+#cont{
+     padding-top: 30px;
+}
+#foams{
+     padding-top: 30px;
+}
+form input {
 
+ padding-left: 25px;
+ border-radius: 5px solid blue !important;
+
+}
+#name{
+  background-image: url(img/name.svg);
+  background-repeat: no-repeat;
+}
+
+#email{
+  background-image: url(img/email.svg);
+  background-repeat: no-repeat;
+}.footer{
+
+
+  background-color: black;
+}
+#kalimg{
+  margin: 10px 0px 0px 20px ;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px white, -5px -5px 10px white;
+
+}
